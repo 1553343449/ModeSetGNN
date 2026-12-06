@@ -1,0 +1,78 @@
+{
+  "phase_a": {
+    "A1": {
+      "best_val": 0.01505970995491807,
+      "best_epoch": 100,
+      "total_epochs": 100
+    },
+    "A2": {
+      "best_val": 0.016727068803238536,
+      "best_epoch": 94,
+      "total_epochs": 100
+    },
+    "A3": {
+      "best_val": 0.014633881937361115,
+      "best_epoch": 95,
+      "total_epochs": 100
+    },
+    "A4": {
+      "best_val": 0.014304837635236827,
+      "best_epoch": 98,
+      "total_epochs": 100
+    }
+  },
+  "phase_b": {
+    "B1_s42": {
+      "best_val": 0.012086072000498117,
+      "best_epoch": 87,
+      "total_epochs": 100
+    },
+    "B1_s43": {
+      "best_val": 0.012285452214730166,
+      "best_epoch": 94,
+      "total_epochs": 100
+    },
+    "B1_s44": {
+      "best_val": 0.011727909393580736,
+      "best_epoch": 100,
+      "total_epochs": 100
+    },
+    "B2_s42": {
+      "best_val": 0.011348665854686748,
+      "best_epoch": 99,
+      "total_epochs": 100
+    },
+    "B2_s43": {
+      "best_val": 0.011426499793445165,
+      "best_epoch": 94,
+      "total_epochs": 100
+    },
+    "B2_s44": {
+      "best_val": 0.011738275007366598,
+      "best_epoch": 94,
+      "total_epochs": 100
+    }
+  },
+  "phase_c": {
+    "C_s42": {
+      "best_val": 0.010563679064134277,
+      "best_epoch": 72,
+      "total_epochs": 87
+    },
+    "C_s43": {
+      "best_val": 0.010499911976681785,
+      "best_epoch": 73,
+      "total_epochs": 88
+    },
+    "C_s44": {
+      "best_val": 0.010572329248145211,
+      "best_epoch": 100,
+      "total_epochs": 100
+    }
+  },
+  "final_config": {
+    "hidden": 128,
+    "num_layers": 2,
+    "learning_rate": 0.001
+  }
+}

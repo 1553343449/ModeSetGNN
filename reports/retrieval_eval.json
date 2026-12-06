@@ -1,0 +1,18 @@
+{
+  "model": "C_s43",
+  "n_queries": 1000,
+  "n_candidates": 12370,
+  "tolerance": 30,
+  "intensity_weight": 0.15,
+  "top1": 0.134,
+  "top5": 0.32,
+  "top10": 0.412,
+  "mrr": 0.22663233813189987,
+  "true_in_candidates": 1000,
+  "avg_valid_candidates": 4728.802,
+  "random_baseline": {
+    "top1": 0.0,
+    "top5": 0.004,
+    "mrr": 0.0035742292635494942
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "python": "3.10.12",
+  "torch": "2.14.1+cpu",
+  "numpy": "2.2.6",
+  "pandas": "2.3.3",
+  "rdkit": "2026.09.2",
+  "platform": "Ubuntu 22.04, CPU-only, 224 vCPUs"
+}

@@ -1,0 +1,32 @@
+sheet: 0
+columns:
+  smiles: SMILES strings
+  coordinates: Molecular geometries (Cartesian) (Å)
+  numbers: Atomic numbers
+  frequency: Harmonic vibrational wavenumbers (cm⁻¹)
+  intensity: Harmonic IR intensities (km x mol⁻¹)
+  warnings: Warnings / notes
+spectrum: {min: 400, max: 4000, step: 20, shape: gaussian, width: 20, scale: 1.0}
+seed: 42
+hidden: 32
+learning_rate: 0.001
+epochs: 10
+batch_size: 8
+tolerance: 30
+experimental_prominence: 0.05
+predicted_prominence_fraction: 0.05
+baseline: false
+smooth: 0
+measurement_range: [400, 4000]
+intensity_weight: 0
+low_score_threshold: 0.2
+# 训练模式集合使用的权重，与实验峰匹配的 intensity_weight 不同。
+mode_set:
+  num_layers: 2
+  slots: 64
+  frequency_scale: 1000.0
+  frequency_weight: 1.0
+  intensity_weight: 0.1
+  presence_weight: 0.2
+  presence_threshold: 0.5
+  minimum_predicted_intensity: 0.0
