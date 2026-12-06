@@ -1,5 +1,7 @@
 # ModeSetGNN: Infrared Vibrational Mode Prediction and Molecular Candidate Ranking
 
+本项目是复旦大学 2026 - 2027 学年秋季学期课程 “人工智能在化学中的应用”的期末项目。
+
 本项目使用 ModeSetGNN 从分子图预测理论红外振动模式。输入一份波数和强度列表以及已有候选 SMILES 后，程序为候选生成三维构象、预测振动模式，再通过一对一匹配给候选排序。
 
 ## 快速推理
